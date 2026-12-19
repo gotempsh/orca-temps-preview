@@ -1,4 +1,4 @@
-# Temps Preview for Orca
+# Temps.sh for Orca
 
 A right-sidebar panel with the [Temps](https://temps.sh) project that deploys your repository, at
 a glance, like its overview page in Temps, and quick actions that start agents on what it finds.
@@ -82,5 +82,5 @@ MIT
 
 ---
 Published from `orca/temps-preview` in
-[gotempsh/temps-ade-plugins](https://github.com/gotempsh/temps-ade-plugins) at 959a1ed, where
+[gotempsh/temps-ade-plugins](https://github.com/gotempsh/temps-ade-plugins) at 80b5fe1, where
 development and the full test suite live.
