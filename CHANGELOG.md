@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.3
+
+- Moved to github.com/gotempsh/orca-temps. The old address redirects, and the plugin id is unchanged.
+
 ## 0.9.2
 
 - Renamed to Temps.sh. The plugin id is unchanged, so existing installs update in place.

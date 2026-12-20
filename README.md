@@ -28,7 +28,7 @@ trimmed stack traces and list the rest by name.
 ## Install
 
 ```sh
-orca plugin install gotempsh/orca-temps-preview
+orca plugin install gotempsh/orca-temps
 orca plugin update gotempsh.temps-preview   # later, for new versions
 ```
 
@@ -81,6 +81,6 @@ generated from `packages/temps-client` by `scripts/sync-client.mjs` in
 MIT
 
 ---
-Published from `orca/temps-preview` in
-[gotempsh/temps-ade-plugins](https://github.com/gotempsh/temps-ade-plugins) at 80b5fe1, where
+Published from `orca/temps` in
+[gotempsh/temps-ade-plugins](https://github.com/gotempsh/temps-ade-plugins) at 7307b7e, where
 development and the full test suite live.
